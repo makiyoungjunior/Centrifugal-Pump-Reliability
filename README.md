@@ -111,7 +111,7 @@ industrial equipment performance.
 
 - [x] Project repository created
 - [x] Initial project plan documented
-- [ ] Centrifugal pump fundamentals
+- [x] Centrifugal pump fundamentals
 - [ ] Failure mode identification
 - [ ] FMEA development
 - [ ] Reliability calculations
