@@ -3,7 +3,7 @@
 **Author:** Maki Young Junior  
 **Discipline:** Mechanical Engineering  
 **Field Of Interest:** Reliability Engineering  
-**Project Status:** Planning
+**Project Status:** Completed
 
 ## 1. Project Overview
 
