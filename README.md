@@ -113,7 +113,7 @@ industrial equipment performance.
 - [x] Initial project plan documented
 - [x] Centrifugal pump fundamentals
 - [X] Failure mode identification
-- [ ] FMEA development
-- [ ] Reliability calculations
-- [ ] Maintenance evaluation
-- [ ] Final engineering report
+- [x] FMEA development
+- [x] Reliability calculations
+- [x] Maintenance evaluation
+- [x] Final engineering report
