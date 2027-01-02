@@ -117,3 +117,71 @@ industrial equipment performance.
 - [x] Reliability calculations
 - [x] Maintenance evaluation
 - [x] Final engineering report
+## 9. Preliminary Reliability Analysis Results
+
+### Overview
+
+This educational investigation uses hypothetical
+operating and maintenance data to demonstrate
+basic centrifugal pump reliability calculations.
+
+### Assumed Operating Data
+
+| Parameter | Value |
+|---|---:|
+| Total Operating Time | 1,000 hours |
+| Number of Failures | 4 |
+| Total Repair Time | 20 hours |
+
+### Calculated Reliability Indicators
+
+| Indicator | Result |
+|---|---:|
+| Mean Time Between Failures (MTBF) | 250 hours |
+| Mean Time To Repair (MTTR) | 5 hours |
+| Estimated Equipment Availability | 98.04% |
+
+### Reliability Improvement Scenario
+
+A hypothetical improvement scenario was evaluated
+by reducing average repair duration from five
+hours to three hours while keeping MTBF constant.
+
+| Parameter | Original | Improved |
+|---|---:|---:|
+| MTBF | 250 hours | 250 hours |
+| MTTR | 5 hours | 3 hours |
+| Availability | 98.04% | 98.81% |
+
+### Engineering Interpretation
+
+The hypothetical analysis demonstrates that
+reducing average repair duration can improve
+equipment availability even when failure
+frequency remains unchanged.
+
+The improvement scenario represents a 40%
+reduction in MTTR and an availability increase
+of approximately 0.77 percentage points.
+
+This illustrates the importance of maintainability
+in equipment performance.
+
+### Engineering Limitations
+
+All operating data and failure scenarios are
+hypothetical and intended for educational purposes.
+
+The calculated results do not represent actual
+industrial equipment performance.
+
+The simplified availability model does not
+account for all operational delays, planned
+maintenance, or site-specific constraints.
+
+### Supporting Workbook
+
+The detailed FMEA and reliability calculations
+are available in:
+
+centrifugal-pump-fmea.xlsx
